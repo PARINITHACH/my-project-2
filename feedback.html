@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback Form | Student Feedback System</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+  <header>
+    <h1>🧾 Student Feedback Form</h1>
+    <p id="welcomeMsg"></p>
+  </header>
+
+  <form id="feedbackForm">
+    <fieldset>
+      <legend>Provide Your Feedback</legend>
+
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+
+      <label for="course">Course:</label>
+      <input type="text" id="course" placeholder="Enter your course name" required>
+
+      <label for="faculty">Faculty:</label>
+      <select id="faculty" required>
+        <option value="">Select Faculty</option>
+        <option value="Prof. Manasa mam">Prof. Manasa mam</option>
+        <option value="Prof. Sravani mam">Prof. Sravani mam</option>
+        <option value="Prof. chandra sekhar sir">Prof. chandra sekhar sir</option>
+        
+        
+      </select>
+
+      <label for="rating">Rating (1–5):</label>
+      <input type="number" id="rating" min="1" max="5" required>
+
+      <label for="comments">Comments:</label>
+      <textarea id="comments" rows="4" placeholder="Enter your feedback..."></textarea>
+
+      <button type="submit" class="btn">Submit Feedback</button>
+      <button type="button" id="logoutBtn" class="btn">Logout</button>
+    </fieldset>
+  </form>
+
+  <footer>
+    <p>© 2025 Student Feedback Management System</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
